@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prince WebCraft creates professional websites for businesses and individuals.">
+  <title>Prince WebCraft | Professional Website Design</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #081426;
+      color: white;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #101f35;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      color: #38d6e8;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+    }
+
+    nav a:hover {
+      color: #38d6e8;
+    }
+
+    .hero {
+      padding: 100px 8%;
+      text-align: center;
+      background: linear-gradient(135deg, #102b48, #081426);
+    }
+
+    .hero h1 {
+      font-size: 45px;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 span {
+      color: #38d6e8;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 0 auto 25px;
+      color: #c5d3e5;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #38d6e8;
+      color: #081426;
+      padding: 12px 25px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 65px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      color: #38d6e8;
+      font-size: 30px;
+      margin-bottom: 35px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+
+    .service {
+      background: #13243c;
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid #263b57;
+    }
+
+    .service h3 {
+      color: #38d6e8;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      margin-top: 15px;
+      font-weight: bold;
+      color: #38d6e8;
+    }
+
+    .about {
+      background: #101f35;
+      text-align: center;
+    }
+
+    .about p {
+      max-width: 700px;
+      margin: auto;
+      color: #c5d3e5;
+    }
+
+    .contact {
+      max-width: 650px;
+      margin: auto;
+    }
+
+    form {
+      background: #13243c;
+      padding: 25px;
+      border-radius: 12px;
+    }
+
+    label {
+      display: block;
+      margin: 14px 0 5px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      border-radius: 6px;
+      border: 1px solid #52657d;
+      background: #081426;
+      color: white;
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 14px;
+      border: none;
+      border-radius: 7px;
+      background: #38d6e8;
+      color: #081426;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #050d19;
+      text-align: center;
+      padding: 25px;
+      color: #b7c5d8;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      header {
+        justify-content: center;
+      }
+
+      nav a {
+        margin: 5px;
+        display: inline-block;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Prince WebCraft</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Order</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>We Build <span>Professional Websites</span></h1>
+  <p>
+    Helping businesses and individuals grow online with modern,
+    affordable and mobile-friendly websites.
+  </p>
+  <a href="#contact" class="btn">Order Your Website</a>
+</section>
+
+<section id="services">
+  <h2 class="section-title">Our Services</h2>
+
+  <div class="services">
+    <div class="service">
+      <h3>Basic Website</h3>
+      <p>A clean website for individuals and small businesses.</p>
+      <div class="price">From KSh 3,000</div>
+    </div>
+
+    <div class="service">
+      <h3>Business Website</h3>
+      <p>A professional website to showcase your business and services.</p>
+      <div class="price">From KSh 6,000</div>
+    </div>
+
+    <div class="service">
+      <h3>Premium Website</h3>
+      <p>A larger website with additional pages and features.</p>
+      <div class="price">From KSh 10,000</div>
+    </div>
+
+    <div class="service">
+      <h3>Business Plans</h3>
+      <p>Clear and organized business plans for new ideas.</p>
+      <div class="price">From KSh 1,000</div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2 class="section-title">About Prince WebCraft</h2>
+  <p>
+    Prince WebCraft provides affordable digital solutions.
+    Our goal is to help small businesses, entrepreneurs and
+    individuals establish a strong online presence.
+  </p>
+</section>
+
+<section id="contact">
+  <div class="contact">
+    <h2 class="section-title">Place Your Order</h2>
+
+    <form id="orderForm">
+      <label for="name">Your Name</label>
+      <input id="name" type="text" required>
+
+      <label for="email">Your Email</label>
+      <input id="email" type="email" required>
+
+      <label for="service">Choose a Service</label>
+      <select id="service" required>
+        <option value="">Select a service</option>
+        <option value="Basic Website - KSh 3,000">Basic Website</option>
+        <option value="Business Website - KSh 6,000">Business Website</option>
+        <option value="Premium Website - KSh 10,000">Premium Website</option>
+        <option value="Business Plan - KSh 1,000">Business Plan</option>
+      </select>
+
+      <label for="details">Describe What You Need</label>
+      <textarea id="details" required></textarea>
+
+      <button type="submit">Send Order by Email</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Prince WebCraft. All Rights Reserved.</p>
+  <p>Professional Websites. Affordable Digital Solutions.</p>
+</footer>
+
+<script>
+  document.getElementById("orderForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    // Replace this with your business email address
+    const businessEmail = "YOUR_EMAIL@example.com";
+
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const service = document.getElementById("service").value;
+    const details = document.getElementById("details").value;
+
+    const subject = encodeURIComponent("New Website Order");
+    const body = encodeURIComponent(
+      "Customer Name: " + name +
+      "\nCustomer Email: " + email +
+      "\nService: " + service +
+      "\nProject Details: " + details
+    );
+
+    window.location.href =
+      "mailto:" + businessEmail +
+      "?subject=" + subject +
+      "&body=" + body;
+  });
+</script>
+
+</body>
+</html>
