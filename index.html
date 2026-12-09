@@ -195,7 +195,43 @@
         margin: 5px;
         display: inline-block;
       }
-    }
+   
+.services {
+  padding: 60px 20px;
+  text-align: center;
+  background: #f8fafc;
+}
+
+.services h2 {
+  color: #111827;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.service-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.service-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  width: 250px;
+}
+
+.service-card h3 {
+  color: #0284c7;
+}
+
+.service-card p {
+  color: #475569;
+  line-height: 1.6;
+} }
   </style>
 </head>
 
@@ -216,6 +252,28 @@
     <a href="#about">About</a>
     <a href="#contact">Order</a>
   </nav>
+
+  
+  <div class="service-container">
+    <div class="service-card">
+      <h3>Business Websites</h3>
+      <p>Professional websites for small and growing businesses.</p>
+      <h3>From KSh 5,000</h3>
+    </div>
+
+    <div class="service-card">
+      <h3>E-commerce Websites</h3>
+      <p>Online stores where customers can browse products.</p>
+      <h3>From KSh 10,000</h3>
+    </div>
+
+    <div class="service-card">
+      <h3>Portfolio Websites</h3>
+      <p>Showcase your skills, projects and achievements.</p>
+      <h3>From KSh 3,000</h3>
+    </div>
+  </div>
+</section>
 </header>
 
 <section class="hero" id="home">
